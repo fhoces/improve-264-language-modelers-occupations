@@ -1,0 +1,12 @@
+1. Language modeling score against the authors' sheet: passed
+   occupations: 774; all in both: True; largest absolute difference: 1.21e-06 (tolerance 0.0001)
+2. Main output, top 20 of Table 1's right column (same order, each score within 0.001): passed, 20 of 20
+3. Whole printed list: 774 rows read, ranks 1 to 774, no gap: True
+   rows at another rank: 0; scores more than 0.001 apart: 0; equal at the printed digits: 773
+   11-9013 Farmers, Ranchers, and Other Agricultural Managers: printed -0.158, ours -0.1585000
+4. Correlation with the original score, printed 0.979: passed, 0.97898 over 774 occupations
+5. Original score against the authors' Appendix A: NOT EQUAL, 774 occupations, largest absolute difference 3.79e-02
+   occupations with one O*NET code: 678, largest difference 0.00023; with several: 96, largest difference 0.03793
+   cause: the authors' program for Appendix A counts some O*NET codes more than others (test/original_score.py)
+   top 20 of Appendix A equal to ours, same order: True
+6. Table 1, left column, names in the same order: passed, 20 of 20

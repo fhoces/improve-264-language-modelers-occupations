@@ -1,0 +1,12 @@
+weights column: only_languagemodeling
+abilities with a score: 52
+O*NET codes: 968; abilities per code, lowest and highest: 52 and 52
+SOC codes: 774; kept after the match with the occupation list: 774; listed occupations with no O*NET abilities, left out: 67
+mean of the score: -1.5e-16; standard deviation (n minus 1): 1.0000000000
+exact ties: 0
+weights column: binary_all
+abilities with a score: 52
+O*NET codes: 968; abilities per code, lowest and highest: 52 and 52
+SOC codes: 774; kept after the match with the occupation list: 774; listed occupations with no O*NET abilities, left out: 67
+mean of the score: -3.7e-17; standard deviation (n minus 1): 1.0000000000
+exact ties: 0

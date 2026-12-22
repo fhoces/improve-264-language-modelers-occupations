@@ -1,0 +1,4 @@
+Tue Dec 22 01:32:20 PST 2026
+40473dcb27ad03127a8599a6cc1bb9253f75669990136fc7db94fd57ee456686  out/choices.tsv
+The sha256 above is of the first ten lines of out/choices.tsv. The last line was added after the run and changes no choice.
+On 22 December 2026 the second check reworded that last line and added one more line below it. The first ten lines are unchanged.

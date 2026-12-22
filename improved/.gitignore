@@ -1,0 +1,8 @@
+# Full lists of scores. They are ours, but equal the authors' unlicensed files to several decimals. run_all.sh makes them.
+out/lm_aioe.csv
+out/orig_aioe.csv
+out/table1_right.csv
+out/table1_left.csv
+out/table1_left_top20.csv
+not-public/
+__pycache__/

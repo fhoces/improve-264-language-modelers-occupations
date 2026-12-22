@@ -1,0 +1,7 @@
+Our language modeling score against the authors' sheet, 774 occupations by SOC code (summary only)
+largest absolute difference: 1.21e-06
+median absolute difference: 2.54e-07
+occupations more than 1e-06 apart: 9
+occupations more than 1e-05 apart: 0
+occupations more than 1e-04 apart: 0
+same order of all occupations: True

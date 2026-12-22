@@ -1,0 +1,5 @@
+abilities marked in the authors' program: 21 cognitive, 12 sensory
+rows left per O*NET code after the authors' line 168: 20 to 34
+each O*NET code counted once (the language modeling program): largest difference from Appendix A 0.0379261; more than 0.0001 apart: 391 of 774; same order of all 774: False
+each O*NET code counted once per row left (the Appendix A program): largest difference from Appendix A 0.0000021; more than 0.0001 apart: 0 of 774; same order of all 774: True
+the repeated rows explain the gap: passed

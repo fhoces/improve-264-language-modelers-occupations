@@ -1,0 +1,9 @@
+file	where it is in the authors' package	sha256	used for
+application_variations.dta	Generative AI/	3c86f4bf9665098ab0843a4a8ce5ac9b31301e82cec8f91200dbdbe3af45757a	the weights on the ten applications
+abilities_2020.dta	Input/ (the same file is in Generative AI/)	de4a03fc4ba2cace7f80e5334746b0e7035cc776d8da2110117046969da9671a	O*NET importance and level of 52 abilities
+mturk_mapping_matrix.dta	Input/	22e8ec467acedd11924c64c5e5d13e665447ee67fb4b3a52d717cebe0cca14ee	the application by ability matrix from the authors' crowd survey
+occ_title_2020.dta	Input/	0487f496c015ddda3d4ac98fe6fc8d90f84158c60516401d63ba6ecb6956435d	the occupation list and titles
+Language Modeling AIOE and AIIE.xlsx	top folder	ccdd1fb916dfa404914367eafde7c00b7148ea86f18fe616240bc85cf6131c8b	check only
+AIOE_DataAppendix.xlsx	top folder	c123b4c64840aff3568ae6c97256678719b88a74d45b6362dbefb5af34667b95	check only
+2303.01157v2.pdf	not in the package: https://arxiv.org/pdf/2303.01157v2	8ecd70d65e875b817cded2b13bb4e668d196a4ef737c2411ddda32f56a17ad2b	check only: the printed list and Table 1
+AIOE, AIIE, and AIGE Construction.do	Input/	eea9639788339673e524c1c4f893ec4cefd8a5066df133dc35e175d794e68a71	check only: the authors' program for the 2021 scores (test/original_score.py)

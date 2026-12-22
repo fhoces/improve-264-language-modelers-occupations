@@ -1,0 +1,21 @@
+rank, printed SOC code, our SOC code, printed score, our score, match, occupation
+ 1  41-9041  41-9041  1.926  1.926  yes  Telemarketers
+ 2  25-1123  25-1123  1.857  1.857  yes  English Language and Literature Teachers, Postsecondary
+ 3  25-1124  25-1124  1.814  1.814  yes  Foreign Language and Literature Teachers, Postsecondary
+ 4  25-1125  25-1125  1.813  1.813  yes  History Teachers, Postsecondary
+ 5  25-1112  25-1112  1.802  1.802  yes  Law Teachers, Postsecondary
+ 6  25-1126  25-1126  1.800  1.800  yes  Philosophy and Religion Teachers, Postsecondary
+ 7  25-1067  25-1067  1.770  1.770  yes  Sociology Teachers, Postsecondary
+ 8  25-1065  25-1065  1.770  1.770  yes  Political Science Teachers, Postsecondary
+ 9  25-1111  25-1111  1.754  1.754  yes  Criminal Justice and Law Enforcement Teachers, Postsecondary
+10  19-3041  19-3041  1.747  1.747  yes  Sociologists
+11  25-1113  25-1113  1.739  1.739  yes  Social Work Teachers, Postsecondary
+12  25-1066  25-1066  1.716  1.716  yes  Psychology Teachers, Postsecondary
+13  25-1122  25-1122  1.702  1.702  yes  Communications Teachers, Postsecondary
+14  19-3094  19-3094  1.687  1.687  yes  Political Scientists
+15  25-1062  25-1062  1.669  1.669  yes  Area, Ethnic, and Cultural Studies Teachers, Postsecondary
+16  23-1022  23-1022  1.647  1.647  yes  Arbitrators, Mediators, and Conciliators
+17  23-1023  23-1023  1.646  1.646  yes  Judges, Magistrate Judges, and Magistrates
+18  25-1064  25-1064  1.629  1.629  yes  Geography Teachers, Postsecondary
+19  25-1082  25-1082  1.626  1.626  yes  Library Science Teachers, Postsecondary
+20  19-3031  19-3031  1.626  1.626  yes  Clinical, Counseling, and School Psychologists

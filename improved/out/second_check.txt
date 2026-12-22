@@ -1,0 +1,2 @@
+second computation against the main one: passed, 774 occupations, largest difference 7.9e-15, same order: True
+average of ratios instead of ratio of averages: largest change of a score 0.1079; same top 20 in the same order: False; occupations with more than one O*NET code: 96

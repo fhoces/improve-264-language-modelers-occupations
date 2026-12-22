@@ -1,0 +1,14 @@
+__pycache__/
+*.pdf
+*.zip
+*.dta
+*.xlsx
+*.do
+not-public/
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/lm_aioe.csv
+improved/out/orig_aioe.csv
+improved/out/table1_right.csv
+improved/out/table1_left.csv
+improved/out/table1_left_top20.csv
