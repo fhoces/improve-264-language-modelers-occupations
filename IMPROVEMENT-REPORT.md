@@ -5,8 +5,8 @@
 | Study | How will Language Modelers like ChatGPT Affect Occupations and Industries? |
 | Authors | Ed Felten, Manav Raj and Robert Seamans, 2023 |
 | Version used | Draft of 18 March 2023, arXiv version 2 (the latest), https://arxiv.org/abs/2303.01157v2 |
-| Census score before | 4 of 7: licensed software, needs Stata |
-| Census score after | 6 of 7: runs from the processed data the authors posted and the main output matches; marks "our translation" and "our code" (the sort) |
+| Census score before | 3 of 6: licensed software, needs Stata |
+| Census score after | 5 of 6: runs from the processed data the authors posted and the main output matches; marks "our translation" and "our code" (the sort) |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (searches, code, checks), checked by a second agent of the same model, from a plan by Claude Fable 5.2, under the census project's improvement protocol |
 | Cost | 3.01 dollars at API list prices: 1.57 for the translation, the code and its checks and 1.44 for the second check, both of 22 December |
@@ -15,7 +15,7 @@
 The authors posted their data and code, but the code needs Stata, a paid program, and no script makes the ranked list in
 the paper. This work adds a Python translation of the code that scores each occupation, and a short script that sorts the
 scores. It gives the paper's 20 occupations most exposed to language modeling in the same order (Table 1, right column),
-which moves the study from 4 to 6 of 7.
+which moves the study from 3 to 5 of 6.
 
 ## 2. What the authors published
 - **GitHub**, https://github.com/AIOE-Data/AIOE, last change 3 June 2024 (commit adca5fc), no license stated: two Stata
